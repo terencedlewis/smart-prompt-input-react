@@ -1,0 +1,80 @@
+.page-shell {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+
+.prompt-card {
+  width: 100%;
+  max-width: 760px;
+  display: grid;
+  gap: 12px;
+  text-align: left;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: color-mix(in oklab, var(--bg) 94%, #f7f2e8 6%);
+}
+
+.intro,
+.muted {
+  color: var(--text);
+}
+
+.meta-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.questions-grid {
+  display: grid;
+  gap: 8px;
+}
+
+.question-item {
+  display: grid;
+  gap: 6px;
+}
+
+textarea,
+input,
+select,
+button {
+  font: inherit;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: 10px;
+  color: var(--text-h);
+  background: var(--bg);
+}
+
+button {
+  width: max-content;
+  min-width: 120px;
+  background: #005f73;
+  border-color: #005f73;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+  background: color-mix(in oklab, var(--bg) 92%, #ece6dd 8%);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+@media (max-width: 640px) {
+  .prompt-card {
+    padding: 16px;
+  }
+}
